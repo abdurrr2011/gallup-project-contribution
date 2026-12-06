@@ -1,13 +1,11 @@
 // @ts-check
 import { defineConfig, envField } from 'astro/config';
-import tailwind from '@astrojs/tailwind';
 import vercel from '@astrojs/vercel';
 
 export default defineConfig({
   // Pages are pre-rendered; only routes with `prerender = false` (the API) run on Vercel.
   output: 'static',
   adapter: vercel(),
-  integrations: [tailwind({ applyBaseStyles: false })],
   env: {
     schema: {
       TELEGRAM_BOT_TOKEN: envField.string({ context: 'server', access: 'secret', optional: true }),

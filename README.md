@@ -13,10 +13,12 @@ Developed by **Zhenis Magzhan** — Career Developer of Divergents Leadership Sc
 
 ## Запуск
 
+Нужен Node.js 22.23.4+ в ветке 22.x или Node.js 24.x.
+
 ```bash
-npm install
+npm ci
 npm run dev        # http://localhost:4321
-npm test           # тесты движка оценки (Node 22.18+)
+npm test           # тесты движка оценки
 npm run check      # проверка типов Astro/TS
 npm run build
 ```
